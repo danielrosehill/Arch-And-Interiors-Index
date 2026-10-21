@@ -1,6 +1,6 @@
 # Arch And Interiors Index
 
-[![Master Index](https://img.shields.io/badge/Master%20Index-All%20Repositories-purple?style=for-the-badge&logo=github)](https://github.com/danielrosehill/Index)
+[![Master Index](https://img.shields.io/badge/Master%20Index-All%20Repositories-purple?style=for-the-badge&logo=github)](https://github.com/danielrosehill/Start-Here)
 
 A curated resource list for sharing with my favorite architect (my wife) — tools, repos, and occasional mad dabblings I've stumbled across that might help her work or spark something interesting.
 
